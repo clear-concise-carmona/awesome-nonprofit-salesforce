@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-24 00:40 UTC",
+  "checked_at": "2026-12-01 03:42 UTC",
   "results": [
     {
       "repo": "SalesforceFoundation/NPSP",
@@ -58,8 +58,8 @@
     {
       "repo": "salesforce/agentscript",
       "archived": false,
-      "pushed_at": "2026-11-19T23:40:56Z",
-      "stargazers_count": 278
+      "pushed_at": "2026-11-30T23:40:20Z",
+      "stargazers_count": 279
     },
     {
       "repo": "heroku-reference-apps/agentforce-archive-agent",
@@ -106,7 +106,7 @@
     {
       "repo": "salesforce/sa11y",
       "archived": false,
-      "pushed_at": "2026-11-20T19:36:31Z",
+      "pushed_at": "2026-11-30T23:24:20Z",
       "stargazers_count": 111
     },
     {
