@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-01 03:42 UTC",
+  "checked_at": "2026-12-08 02:52 UTC",
   "results": [
     {
       "repo": "SalesforceFoundation/NPSP",
       "archived": false,
-      "pushed_at": "2026-11-12T21:19:43Z",
+      "pushed_at": "2026-12-07T22:16:20Z",
       "stargazers_count": 47
     },
     {
@@ -34,7 +34,7 @@
     {
       "repo": "SFDO-Community/declarative-lookup-rollup-summaries",
       "archived": false,
-      "pushed_at": "2026-11-18T15:39:41Z",
+      "pushed_at": "2026-12-07T15:45:26Z",
       "stargazers_count": 720
     },
     {
@@ -58,8 +58,8 @@
     {
       "repo": "salesforce/agentscript",
       "archived": false,
-      "pushed_at": "2026-11-30T23:40:20Z",
-      "stargazers_count": 279
+      "pushed_at": "2026-12-07T20:33:15Z",
+      "stargazers_count": 280
     },
     {
       "repo": "heroku-reference-apps/agentforce-archive-agent",
@@ -106,13 +106,13 @@
     {
       "repo": "salesforce/sa11y",
       "archived": false,
-      "pushed_at": "2026-11-30T23:24:20Z",
+      "pushed_at": "2026-12-08T00:09:13Z",
       "stargazers_count": 111
     },
     {
       "repo": "SalesforceFoundation/Volunteers-for-Salesforce",
       "archived": false,
-      "pushed_at": "2026-11-10T19:22:19Z",
+      "pushed_at": "2026-12-05T00:30:16Z",
       "stargazers_count": 5
     },
     {
