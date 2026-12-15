@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08 02:52 UTC",
+  "checked_at": "2026-12-15 10:41 UTC",
   "results": [
     {
       "repo": "SalesforceFoundation/NPSP",
@@ -34,8 +34,8 @@
     {
       "repo": "SFDO-Community/declarative-lookup-rollup-summaries",
       "archived": false,
-      "pushed_at": "2026-12-07T15:45:26Z",
-      "stargazers_count": 720
+      "pushed_at": "2026-12-15T03:42:03Z",
+      "stargazers_count": 719
     },
     {
       "repo": "clear-concise-carmona/nonprofit-data-quality-scorecard",
@@ -58,8 +58,8 @@
     {
       "repo": "salesforce/agentscript",
       "archived": false,
-      "pushed_at": "2026-12-07T20:33:15Z",
-      "stargazers_count": 280
+      "pushed_at": "2026-12-15T08:07:09Z",
+      "stargazers_count": 281
     },
     {
       "repo": "heroku-reference-apps/agentforce-archive-agent",
@@ -106,7 +106,7 @@
     {
       "repo": "salesforce/sa11y",
       "archived": false,
-      "pushed_at": "2026-12-08T00:09:13Z",
+      "pushed_at": "2026-12-12T00:17:43Z",
       "stargazers_count": 111
     },
     {
