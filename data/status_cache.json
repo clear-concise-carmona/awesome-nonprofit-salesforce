@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21 21:35 UTC",
+  "checked_at": "2026-12-28 23:16 UTC",
   "results": [
     {
       "repo": "SalesforceFoundation/NPSP",
@@ -34,7 +34,7 @@
     {
       "repo": "SFDO-Community/declarative-lookup-rollup-summaries",
       "archived": false,
-      "pushed_at": "2026-12-21T01:01:26Z",
+      "pushed_at": "2026-12-25T23:55:20Z",
       "stargazers_count": 720
     },
     {
@@ -59,7 +59,7 @@
       "repo": "salesforce/agentscript",
       "archived": false,
       "pushed_at": "2026-12-17T18:51:42Z",
-      "stargazers_count": 282
+      "stargazers_count": 283
     },
     {
       "repo": "heroku-reference-apps/agentforce-archive-agent",
